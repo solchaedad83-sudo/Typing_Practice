@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Master | Premium Practice</title>
+
+    <!-- Google Fonts: Noto Sans KR for Korean, Outfit for Headlines -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@300;400;500;700&family=Outfit:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-mesh"></div>
+
+    <main class="app-container glass-panel">
+        <header>
+            <h1 class="app-title">Typing Flow</h1>
+            <p class="app-subtitle">Focus. Type. Improve.</p>
+        </header>
+
+        <!-- Setup Area -->
+        <div class="setup-area" id="setup-area">
+            <p class="instruction-text">Paste the text you want to practice below:</p>
+            <textarea id="source-text" class="source-text" placeholder="Enter your Korean text here..."
+                spellcheck="false"></textarea>
+            <button id="start-btn" class="primary-btn">Start Practice</button>
+        </div>
+
+        <!-- Typing Practice Area (Hidden by default) -->
+        <div class="typing-area hidden" id="typing-area">
+            <button id="change-text-btn" class="secondary-btn">Change Text</button>
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-label">Progress</span>
+                    <span class="stat-value" id="progress">1 / 10</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">WPM</span>
+                    <span class="stat-value" id="wpm-display">0</span>
+                </div>
+            </div>
+
+            <div class="sentence-display" id="sentence-display">
+                <!-- Spans will be injected here by JS -->
+                Loading...
+            </div>
+
+            <textarea id="typing-input" class="typing-input" placeholder="Start typing here..." autofocus
+                autocomplete="off" spellcheck="false"></textarea>
+
+            <div class="message-area" id="message-area"></div>
+        </div>
+
+        <!-- Result Area (Hidden by default) -->
+        <div class="result-area hidden" id="result-area">
+            <h2 class="result-title">Good Job! 🎉</h2>
+            <div class="result-stats">
+                <div class="result-item">
+                    <span class="result-label">Average WPM</span>
+                    <span class="result-value" id="avg-wpm">0</span>
+                </div>
+            </div>
+            <button id="restart-btn" class="primary-btn pulse-btn">Play Again</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
